@@ -29,59 +29,7 @@ I enjoy building real-world applications, solving challenging problems, and cont
 
 ---
 
-## Featured Projects
 
-### FlatMate — Property Rental Platform
-
-A full-stack property rental platform connecting tenants and brokers.
-
-**Features**
-
-* User and broker authentication
-* JWT access and refresh token implementation
-* Property listing and management
-* Responsive UI
-* Secure backend architecture
-
-**Tech Stack**
-
-`MongoDB` `Express.js` `React` `Node.js` `JWT` `Tailwind CSS`
-
----
-
-### ClickJacking Finder
-
-A cybersecurity tool for detecting clickjacking vulnerabilities and analyzing security headers.
-
-**Features**
-
-* Clickjacking vulnerability detection
-* X-Frame-Options analysis
-* Security header inspection
-* Detailed vulnerability reports
-
-**Tech Stack**
-
-`javascript` `HELMET` `HTTP Headers`
-
----
-
-### DownloadKro
-
-A video downloader platform supporting multiple resolutions and media formats.
-
-**Features**
-
-* Multiple resolution downloads
-* MP3 conversion support
-* Responsive interface
-* Fast processing workflow
-
-**Tech Stack**
-
-`Node.js` `Express.js` `JavaScript` `HTML` `CSS`
-
----
 
 ## Tech Stack
 
@@ -154,15 +102,5 @@ A video downloader platform supporting multiple resolutions and media formats.
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=vercel)](YOUR_PORTFOLIO)
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail)](mailto:princetrigun0@gmail.com)
-
-</div>
-
----
-
-<div >
-
-### Building • Learning • Contributing
-
-Open to internships, collaborations, and open-source opportunities.
 
 </div>
