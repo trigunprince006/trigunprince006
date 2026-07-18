@@ -12,25 +12,6 @@ Building scalable web applications, exploring security, and preparing for GSoC a
 
 ---
 
-## About Me
-
-I am a Computer Science student from India passionate about software engineering, cybersecurity, cloud computing, and open-source development.
-
-My current focus areas include:
-
-* Data Structures & Algorithms using C++
-* Full Stack Development with MERN Stack
-* Cloud Computing and Backend Systems
-* Cybersecurity and Web Security
-* Open Source Contributions
-* System Design Fundamentals
-
-I enjoy building real-world applications, solving challenging problems, and continuously improving my technical skills.
-
----
-
-
-
 ## Tech Stack
 
 ### Languages
@@ -82,25 +63,6 @@ I enjoy building real-world applications, solving challenging problems, and cont
 
 ---
 
-## Current Focus
 
-* Strengthening Data Structures and Algorithms
-* Learning System Design Fundamentals
-* Exploring Cloud Computing Technologies
-* Contributing to Open Source Projects
-* Building Production-Ready Full Stack Applications
-* Preparing for GSoC 2026
-
----
-
-## Connect With Me
-
-<div align="justify" >
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin)](YOUR_LINKEDIN)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=vercel)](YOUR_PORTFOLIO)
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail)](mailto:princetrigun0@gmail.com)
 
 </div>
